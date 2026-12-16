@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="GHI SMART" width="360">
+  <img src="assets/banner.gif" alt="Mira · GHI SMART" width="900">
 </p>
 
 <h1 align="center">Mira · AI Agent for Export Sales</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="GHI SMART 戟海智能" width="360">
+  <img src="assets/banner.gif" alt="Mira · GHI SMART 戟海智能" width="900">
 </p>
 
 <h1 align="center">Mira · 外贸 Agent</h1>
